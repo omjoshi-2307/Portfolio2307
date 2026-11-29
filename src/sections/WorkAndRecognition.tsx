@@ -124,24 +124,26 @@ const PROJECTS: Project[] = [
   {
     number: '04',
     title: 'Jal-Sanchaee-Navachar',
-    subtitle: 'Urban Water Management & Conservation Concept',
-    classification: 'AGRITECH / WATER MANAGEMENT · PROTOTYPE',
-    recognition: 'AISSMS TECHATHON 3.0 · 24-HR SPRINT',
+    subtitle: 'Water-First Irrigation Planning Workspace',
+    classification: 'AGRITECH · WEB APPLICATION',
+    recognition: 'EVOLVED FROM AISSMS TECHATHON 3.0 CONCEPT',
     description:
-      'A rapid-prototyped concept exploring water monitoring, tank-level visibility, overflow alerts and estimated consumption insights.',
+      'A web-based irrigation planning application for creating baseline estimates from field and crop details, reviewing local weather context, and managing saved schedules.',
     contribution:
-      'Contributed to problem research, dashboard wireframes, data-flow mapping, rapid prototyping, presentation and team collaboration.',
+      'Worked on the responsive water-themed interface, irrigation planning workflow, authenticated API integration, schedule history, and deployment readiness.',
     caseStudy: {
       problem:
-        'Explore how urban water storage and usage could be made more visible, including tank levels, overflow risk and estimated consumption.',
+        'Make field-level irrigation planning easier to understand by bringing field and crop inputs, baseline estimates, weather context and saved schedules into one workspace.',
       approach:
-        'A 24-hour sprint concept using dashboard wireframes, data-flow mapping, tank-level visibility, overflow alerts and estimated consumption insights.',
+        'The application combines a React workspace, a Node.js API, Firebase Authentication, Cloud Firestore and Open-Meteo weather context.',
       role:
-        'Contributed to problem research, dashboard wireframes, data-flow mapping, rapid prototyping and presentation.',
+        'Worked on the responsive interface, irrigation planning workflow, authenticated API integration, schedule history and deployment readiness.',
       status:
-        'AISSMS Techathon 3.0 concept/prototype; not a fully integrated or deployed water-management system.',
+        'Live web application. Its fixed-factor irrigation estimate is preliminary, not a validated agronomic recommendation; weather data is contextual and is not automatically deducted from the estimate.',
     },
-    techStack: ['Rapid Prototyping', 'Telemetry Design', 'Dashboard Wireframes', 'Sensor Logic'],
+    techStack: ['React 19', 'Vite', 'Node.js', 'Firebase Authentication', 'Cloud Firestore', 'Open-Meteo'],
+    liveUrl: 'https://jal-sanchaee-navachar-web.vercel.app/',
+    githubUrl: 'https://github.com/omjoshi-2307/Jal-Sanchaee-Navachar',
     visualType: 'water',
   },
   {
