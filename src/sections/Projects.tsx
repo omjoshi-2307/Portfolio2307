@@ -70,14 +70,16 @@ const PROJECTS: Project[] = [
   {
     number: '04',
     title: 'Jal-Sanchaee-Navachar',
-    subtitle: 'Urban Water Management & Conservation Concept',
-    classification: 'AGRITECH / WATER MANAGEMENT · PROTOTYPE',
-    recognition: 'AISSMS TECHATHON 3.0 · 24-HR SPRINT',
+    subtitle: 'Water-First Irrigation Planning Workspace',
+    classification: 'AGRITECH · WEB APPLICATION',
+    recognition: 'EVOLVED FROM AISSMS TECHATHON 3.0 CONCEPT',
     description:
-      'A rapid-prototyped concept exploring water monitoring, tank-level visibility, overflow alerts and estimated consumption insights.',
+      'A web-based irrigation planning application for creating baseline estimates from field and crop details, reviewing local weather context, and managing saved schedules.',
     contribution:
-      'Contributed to problem research, dashboard wireframes, data-flow mapping, rapid prototyping, presentation and team collaboration.',
-    techStack: ['Rapid Prototyping', 'Telemetry Design', 'Dashboard Wireframes', 'Sensor Logic'],
+      'Worked on the responsive water-themed interface, irrigation planning workflow, authenticated API integration, schedule history, and deployment readiness.',
+    techStack: ['React 19', 'Vite', 'Node.js', 'Firebase Authentication', 'Cloud Firestore', 'Open-Meteo'],
+    liveUrl: 'https://jal-sanchaee-navachar-web.vercel.app/',
+    githubUrl: 'https://github.com/omjoshi-2307/Jal-Sanchaee-Navachar',
     visualType: 'water',
   },
   {
