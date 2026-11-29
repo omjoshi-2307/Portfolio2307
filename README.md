@@ -131,7 +131,9 @@ An embedded robotics project using ultrasonic distance sensing and motor control
 
 ### ◈ Jal-Sanchaee-Navachar — Water Management Concept
 
-A concept and UI prototype developed during the **AISSMS Techathon 3.0** 24-hour sprint. It explored water-level monitoring, overflow alerts, usage insights, and community water-credit ideas. This was a sprint prototype, not a fully deployed or integrated system.
+A water-first irrigation planning application evolved from the water-conservation work explored during **AISSMS Techathon 3.0**. It helps users create baseline irrigation estimates from field details, review local weather context, and manage saved schedules. The estimate is preliminary and should be checked against local agricultural guidance.
+
+[🌐 **Live Demo**](https://jal-sanchaee-navachar-web.vercel.app/) · [Source Repository](https://github.com/omjoshi-2307/Jal-Sanchaee-Navachar)
 
 ### ◈ CivicLoop — Complaints That Don't Disappear
 
