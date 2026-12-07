@@ -8,13 +8,13 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=190&section=header&text=OM%20JOSHI&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=BUILDING%20WITH%20CURIOSITY.&descAlignY=60&descSize=14&color=0:09090b,50:27272a,100:52525b" width="100%" alt="Monochrome animated portfolio header" />
 
-<a href="https://portfolio2307.vercel.app/">
+<a href="https://om.runs-on.dev/">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=71717A&center=true&vCenter=true&width=650&lines=IT+STUDENT+%2F+BUILDER+%2F+PROBLEM+SOLVER;SOFTWARE+ENGINEERING+%C2%B7+CYBERSECURITY;LEARN+%E2%86%92+BUILD+%E2%86%92+REFINE" alt="Animated introduction" />
 </a>
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-09090b?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio2307.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-09090b?style=for-the-badge&logo=vercel&logoColor=white)](https://om.runs-on.dev/)
 [![GitHub](https://img.shields.io/badge/GITHUB-09090b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/omjoshi-2307)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-09090b?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/0m-joshi2307/)
 [![X](https://img.shields.io/badge/X-09090b?style=for-the-badge&logo=x&logoColor=white)](https://x.com/omjoshi_2307)
@@ -205,7 +205,7 @@ Vite displays the local development URL in the terminal (typically `http://local
 
 <div align="center">
 
-<a href="https://portfolio2307.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-18181b?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://om.runs-on.dev/"><img src="https://img.shields.io/badge/PORTFOLIO-18181b?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 <a href="https://github.com/omjoshi-2307"><img src="https://img.shields.io/badge/GITHUB-18181b?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="https://www.linkedin.com/in/0m-joshi2307/"><img src="https://img.shields.io/badge/LINKEDIN-18181b?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://x.com/omjoshi_2307"><img src="https://img.shields.io/badge/X-18181b?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
@@ -214,7 +214,7 @@ Vite displays the local development URL in the terminal (typically `http://local
 
 <br/><br/>
 
-<a href="https://portfolio2307.vercel.app/">
+<a href="https://om.runs-on.dev/">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=115&section=footer&color=0:52525b,50:27272a,100:09090b" width="100%" alt="Monochrome wave footer" />
 </a>
 
