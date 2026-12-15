@@ -1,5 +1,6 @@
 import { motion, useReducedMotion } from 'motion/react';
-import { ArrowUpRight, Github } from 'lucide-react';
+import { ArrowUpRight } from 'lucide-react';
+import { GithubIcon } from '@/components/ui';
 
 interface Project {
   number: string;
@@ -182,7 +183,7 @@ export function WorkAndRecognition() {
                 <div className="flex flex-wrap gap-3">
                   {project.repository && (
                     <a href={project.repository} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-10 items-center gap-2 border border-[#404040] px-4 py-2 font-mono text-xs uppercase tracking-wider text-white transition-colors hover:border-white">
-                      <Github className="h-3.5 w-3.5" /> Repository <ArrowUpRight className="h-3.5 w-3.5" />
+                      <GithubIcon className="h-3.5 w-3.5" /> Repository <ArrowUpRight className="h-3.5 w-3.5" />
                     </a>
                   )}
                   {project.demo && (
