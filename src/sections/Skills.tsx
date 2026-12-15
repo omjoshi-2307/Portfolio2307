@@ -1,107 +1,52 @@
 import { motion, useReducedMotion } from 'motion/react';
 
-const SKILL_CATEGORIES = [
-  {
-    title: 'Programming Languages',
-    items: ['C', 'C++', 'Python', 'JavaScript', 'TypeScript', 'Rust'],
-  },
-  {
-    title: 'Web Development',
-    items: ['React', 'HTML', 'CSS', 'Tailwind CSS', 'Vite', 'Node.js', 'Express.js'],
-  },
-  {
-    title: 'Databases',
-    items: ['PostgreSQL', 'Supabase', 'Firebase', 'Firestore', 'MongoDB'],
-  },
-  {
-    title: 'Development Tools',
-    items: ['Git', 'GitHub', 'Postman', 'Figma', 'Docker'],
-  },
-  {
-    title: 'Deployment & Platforms',
-    items: ['Vercel', 'Render', 'Linux', 'GitHub Actions'],
-  },
-  {
-    title: 'Blockchain',
-    items: ['Stellar', 'Soroban', 'Freighter Wallet'],
-  },
-  {
-    title: 'AI Technologies',
-    items: ['AI API Integration', 'Retrieval-Augmented Generation (RAG)', 'AI Agents'],
-  },
-] as const;
+const TOOL_GROUPS = [
+  { title: 'Languages', items: 'C · C++ · Python · JavaScript · TypeScript · Rust' },
+  { title: 'Frontend', items: 'HTML · CSS · React · Vite · Tailwind CSS' },
+  { title: 'Backend & data', items: 'Node.js · Express.js · Fastify · PostgreSQL · Supabase · Firebase · MongoDB' },
+  { title: 'Workflow & platforms', items: 'Git · GitHub · Docker · Vercel · Render · Stellar · Soroban' },
+];
 
-const TECHNICAL_INTERESTS = [
-  'AI & Agentic AI',
-  'AI-Powered Software Development',
-  'Full-Stack Development',
-  'Software Architecture',
-  'System Design',
-  'DevOps',
-  'Cloud Computing',
-  'Cybersecurity',
-  'Blockchain & Web3',
-] as const;
+const EXPLORING = ['AI & Agentic AI', 'AI-powered software development', 'Software architecture', 'System design', 'DevOps & cloud', 'Cybersecurity', 'Blockchain & Web3'];
 
 export function Skills() {
-  const shouldReduceMotion = useReducedMotion();
+  const reduceMotion = useReducedMotion();
 
   return (
-    <section
-      id="skills"
-      aria-labelledby="skills-heading"
-      className="scroll-mt-20 border-t border-[#292929] bg-transparent px-6 py-20 sm:px-8 sm:py-28 lg:px-12"
-    >
-      <div className="mx-auto max-w-7xl space-y-12">
-        <motion.div
-          initial={shouldReduceMotion ? false : { opacity: 0, y: 16 }}
-          whileInView={shouldReduceMotion ? undefined : { opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 0.12 }}
-          transition={{ duration: shouldReduceMotion ? 0 : 0.55 }}
-          className="space-y-4"
-        >
-          <p className="font-mono text-xs uppercase tracking-widest text-[#858585]">03 / TECHNICAL TOOLKIT</p>
-          <h2 id="skills-heading" className="font-heading text-4xl font-medium uppercase tracking-tight text-white sm:text-5xl lg:text-6xl">
-            Skills &amp; Technologies.
+    <section id="skills" aria-labelledby="skills-heading" className="scroll-mt-20 border-t border-[#292929] px-6 py-24 sm:px-8 sm:py-32 lg:px-12">
+      <div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-12 lg:gap-16">
+        <div className="space-y-5 lg:col-span-4">
+          <p className="font-mono text-xs uppercase tracking-[0.2em] text-[#858585]">TOOLS & CURIOSITIES</p>
+          <h2 id="skills-heading" className="font-heading text-5xl font-medium leading-[0.95] text-white sm:text-6xl">
+            A toolkit,<br /><span className="italic text-[#A3A3A3]">not a checklist.</span>
           </h2>
-          <p className="max-w-2xl text-sm leading-relaxed text-[#A3A3A3] sm:text-base">
-            Technologies and tools listed in my current technical profile. My experience with each varies by coursework, project work and independent exploration.
+          <p className="max-w-sm text-sm leading-relaxed text-[#858585]">
+            These are technologies I’ve used across coursework, personal builds and team projects. Familiarity differs from one tool to another; the projects above show where they have been applied.
           </p>
-        </motion.div>
-
-        <div className="grid grid-cols-1 gap-x-10 md:grid-cols-2 lg:grid-cols-3">
-          {SKILL_CATEGORIES.map((category, index) => (
-            <motion.article
-              key={category.title}
-              initial={shouldReduceMotion ? false : { opacity: 0, y: 14 }}
-              whileInView={shouldReduceMotion ? undefined : { opacity: 1, y: 0 }}
-              viewport={{ once: true, amount: 0.12 }}
-              transition={{ duration: shouldReduceMotion ? 0 : 0.45, delay: shouldReduceMotion ? 0 : index * 0.035 }}
-              className="border-t border-[#292929] py-6 sm:py-7"
-            >
-              <h3 className="mb-4 font-heading text-xl font-semibold text-white">{category.title}</h3>
-              <ul className="flex flex-wrap gap-2" aria-label={category.title}>
-                {category.items.map((item) => (
-                  <li key={item} className="border border-[#292929] px-2.5 py-2 text-xs text-[#D4D4D4]">
-                    {item}
-                  </li>
-                ))}
-              </ul>
-            </motion.article>
-          ))}
         </div>
 
-        <div className="space-y-5 border-t border-[#292929] pt-8">
-          <div>
-            <p className="font-mono text-xs uppercase tracking-widest text-[#858585]">AREAS OF INTEREST</p>
-            <h3 className="mt-2 font-heading text-2xl font-medium text-white sm:text-3xl">Currently Exploring.</h3>
-          </div>
-          <div className="flex flex-wrap gap-2">
-            {TECHNICAL_INTERESTS.map((item) => (
-              <span key={item} className="border border-[#292929] bg-[#0A0A0A] px-3 py-2 text-xs text-[#D4D4D4]">
-                {item}
-              </span>
-            ))}
+        <div className="space-y-0 border-t border-[#292929] lg:col-span-8">
+          {TOOL_GROUPS.map((group, index) => (
+            <motion.div
+              key={group.title}
+              initial={reduceMotion ? false : { opacity: 0, y: 12 }}
+              whileInView={reduceMotion ? undefined : { opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: reduceMotion ? 0 : 0.4, delay: reduceMotion ? 0 : index * 0.06 }}
+              className="grid gap-3 border-b border-[#292929] py-5 sm:grid-cols-[180px_1fr] sm:gap-6"
+            >
+              <h3 className="font-mono text-[10px] uppercase tracking-wider text-[#858585]">{group.title}</h3>
+              <p className="text-sm leading-relaxed text-[#D4D4D4]">{group.items}</p>
+            </motion.div>
+          ))}
+
+          <div className="space-y-4 pt-8">
+            <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-[#858585]">WHAT I’M EXPLORING</p>
+            <ul className="flex flex-wrap gap-2">
+              {EXPLORING.map((item) => (
+                <li key={item} className="border border-[#292929] px-3 py-2 text-xs text-[#D4D4D4]">{item}</li>
+              ))}
+            </ul>
           </div>
         </div>
       </div>
