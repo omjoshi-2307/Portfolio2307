@@ -49,7 +49,7 @@ export function About() {
             <ul className="space-y-3">
               {APPROACH.map((item, index) => (
                 <li key={item} className="flex gap-3 text-sm leading-relaxed text-[#A3A3A3]">
-                  <span className="font-mono text-xs text-[#737373]">0{index + 1}</span>
+                  <span className="font-mono text-xs text-[#858585]">0{index + 1}</span>
                   <span>{item}</span>
                 </li>
               ))}

@@ -214,7 +214,7 @@ export function WorkAndRecognition() {
           <div className="grid grid-cols-1 gap-3 md:grid-cols-2">
             {PARTICIPATION.map((item, index) => (
               <article key={item.name} className="flex gap-4 border-b border-[#292929] py-4">
-                <span className="font-mono text-xs text-[#737373]">0{index + 1}</span>
+                <span className="font-mono text-xs text-[#858585]">0{index + 1}</span>
                 <div className="space-y-1">
                   <h4 className="text-sm font-medium text-white">{item.name}</h4>
                   <p className="text-xs leading-relaxed text-[#858585]">{item.detail}</p>
