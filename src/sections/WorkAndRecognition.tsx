@@ -97,10 +97,11 @@ export function WorkAndRecognition() {
           </div>
 
           <div className="space-y-5">
-            {projects.map((project) => (
+            {projects.map((project, index) => (
               <motion.article
                 key={project.number}
                 {...reveal}
+                style={{ position: 'sticky', top: '6rem', zIndex: index + 1 }}
                 className="space-y-6 border border-[#292929] bg-[#0A0A0A] p-6 sm:p-8 lg:p-9"
               >
                 <div className="flex flex-col justify-between gap-4 border-b border-[#292929] pb-5 sm:flex-row sm:items-start">
