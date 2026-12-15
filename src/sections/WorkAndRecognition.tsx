@@ -252,6 +252,14 @@ export function WorkAndRecognition() {
             <p className="mt-2 text-sm text-[#A3A3A3]">Certificate of Excellence</p>
           </article>
         </div>
+
+        <div id="languages" className="scroll-mt-24 space-y-5 border-t border-[#292929] pt-10">
+          <div>
+            <p className="font-mono text-xs uppercase tracking-widest text-[#858585]">04.5 / LANGUAGES</p>
+            <h3 className="mt-2 font-heading text-3xl font-medium uppercase text-white">Languages.</h3>
+          </div>
+          <p className="text-sm text-[#D4D4D4]">English <span className="px-2 text-[#737373]">·</span> Hindi <span className="px-2 text-[#737373]">·</span> Marathi</p>
+        </div>
       </div>
     </section>
   );
