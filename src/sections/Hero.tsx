@@ -473,7 +473,7 @@ export function Hero({ introFinished = true, imageSrc = grayscalePortrait }: Her
               className="border-l-2 border-accent pl-4 py-1"
             >
               <p className="font-heading text-base sm:text-lg md:text-xl lg:text-2xl font-normal italic tracking-wide text-[#F5F5F5] leading-snug">
-                Learning systems. Building useful software.
+                I like turning ideas into working software.
               </p>
             </motion.div>
 
@@ -484,7 +484,7 @@ export function Hero({ introFinished = true, imageSrc = grayscalePortrait }: Her
               animate={isRevealed ? 'visible' : 'hidden'}
               className="font-sans text-xs sm:text-sm text-[#A3A3A3] leading-relaxed max-w-lg text-left"
             >
-              I&apos;m an Information Technology student interested in software development and emerging technologies. I enjoy exploring technology, working on practical projects, collaborating with others, and learning new things through hands-on experience.
+              I’m an IT student who learns by building, experimenting and figuring out how the pieces fit together.
             </motion.p>
 
             {/* Calls to Action */}
