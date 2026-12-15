@@ -67,7 +67,7 @@ export function WorkAndRecognition() {
   const reduceMotion = useReducedMotion();
 
   const reveal = {
-    initial: reduceMotion ? false : { opacity: 0, y: 14 },
+    initial: reduceMotion ? false : { opacity: 0, y: 22 },
     whileInView: reduceMotion ? undefined : { opacity: 1, y: 0 },
     viewport: { once: true, amount: 0.08 },
     transition: { duration: reduceMotion ? 0 : 0.5 },
@@ -167,13 +167,13 @@ export function WorkAndRecognition() {
           </div>
           <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
             {COMMUNITY.map((item, index) => (
-              <article key={item.name} className="flex gap-4 border-b border-[#292929] py-4">
+              <motion.article key={item.name} {...reveal} transition={{ duration: reduceMotion ? 0 : 0.5, delay: index * 0.08 }} className="flex gap-4 border-b border-[#292929] py-4">
                 <span className="font-mono text-xs text-[#858585]">0{index + 1}</span>
                 <div className="space-y-1">
                   <h4 className="text-sm font-medium text-white">{item.name}</h4>
                   <p className="text-xs leading-relaxed text-[#858585]">{item.detail}</p>
                 </div>
-              </article>
+              </motion.article>
             ))}
           </div>
         </div>
