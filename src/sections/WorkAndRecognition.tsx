@@ -1,5 +1,5 @@
 import { motion, useReducedMotion } from 'motion/react';
-import { ArrowUpRight, CalendarDays, Github } from 'lucide-react';
+import { ArrowUpRight, Github } from 'lucide-react';
 
 interface Project {
   number: string;
