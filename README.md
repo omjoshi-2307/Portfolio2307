@@ -1,59 +1,103 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=180&section=header&text=OM%20JOSHI&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=BUILDING%20WITH%20CURIOSITY&descAlignY=60&descSize=14&color=0:09090b,50:27272a,100:52525b" width="100%" alt="Om Joshi portfolio header" />
+<h1>OM JOSHI</h1>
 
-<a href="https://om.runs-on.dev/">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2800&pause=900&color=A1A1AA&center=true&vCenter=true&width=620&lines=INFORMATION+TECHNOLOGY+STUDENT;SOFTWARE+DEVELOPMENT+%C2%B7+ENGINEERING;LEARN+%E2%86%92+BUILD+%E2%86%92+REFINE" alt="Animated introduction" />
-</a>
+<p><code>B.TECH INFORMATION TECHNOLOGY</code> &nbsp;·&nbsp; <code>SOFTWARE DEVELOPMENT</code> &nbsp;·&nbsp; <code>ENGINEERING</code></p>
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-09090b?style=for-the-badge&logo=vercel&logoColor=white)](https://om.runs-on.dev/)
-[![GitHub](https://img.shields.io/badge/GITHUB-09090b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/omjoshi-2307)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-09090b?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/0m-joshi2307/)
+<p><a href="https://om.runs-on.dev/">PORTFOLIO ↗</a> &nbsp; / &nbsp; <a href="https://github.com/omjoshi-2307">GITHUB ↗</a> &nbsp; / &nbsp; <a href="https://www.linkedin.com/in/0m-joshi2307/">LINKEDIN ↗</a></p>
+
+<p><sub>LEARN → BUILD → REFINE</sub></p>
 
 </div>
 
 ---
 
-## About
+<p align="right"><code>00 / THE REPOSITORY</code></p>
 
-I'm **Om Joshi**, a B.Tech Information Technology student exploring software development, engineering practices, and emerging technologies. This repository contains the source code for my personal portfolio.
+This repository contains the source code for my personal portfolio — a considered space for selected work, technical interests, contributions, and ways to connect.
 
-The site presents selected projects, my contributions, technical interests, and ways to connect. Its visual direction is editorial and monochrome, with responsive layouts, motion details, and accessibility-conscious interactions.
+The portfolio follows an editorial, monochrome visual direction: a black canvas, restrained typography, fine borders, deliberate spacing, and subtle motion. The experience is responsive and built with accessibility in mind.
 
-**Live website:** [om.runs-on.dev](https://om.runs-on.dev/)
+<p align="center"><a href="https://om.runs-on.dev/"><strong>om.runs-on.dev ↗</strong></a></p>
 
-## Featured work
+---
 
-| Project | Role | What it is |
-|---|---|---|
-| [AssetLoop](https://github.com/omjoshi-2307/AssetLoop) | Sole Developer | Asset rental, resale, and reuse platform concept for businesses and event organisers. [Live demo](https://assetloop-platform.vercel.app/) |
-| [SureD](https://github.com/Khushal-93/SureD) | Frontend Developer & Contributor | Stellar/Soroban-based rental security-deposit escrow concept, built with Team Obscura. [Live demo](https://sure-d.vercel.app/) |
-| [Jal-Sanchaee-Navachar](https://github.com/omjoshi-2307/Jal-Sanchaee-Navachar) | Team Lead | Smart irrigation and water-management platform developed with Team Lumina. [Live demo](https://jal-sanchaee-navachar-web.vercel.app/) |
+<p align="right"><code>01 / SELECTED WORK</code></p>
 
-Project roles describe my contribution; team outcomes and collaborative work are not presented as individual achievements.
+## Projects
+
+<table>
+  <tr>
+    <td width="56">
+      <code>01</code>
+    </td>
+    <td>
+      <strong><a href="https://github.com/omjoshi-2307/AssetLoop">ASSETLOOP ↗</a></strong><br/>
+      <sub>SOLE DEVELOPER · ABCNMIET PROMPTWARS</sub><br/><br/>
+      A platform concept for businesses and event organisers to rent, resell, and reuse underutilised assets.<br/><br/>
+      <sub>React · TypeScript · Supabase · PostgreSQL · Vercel Functions</sub><br/>
+      <a href="https://assetloop-platform.vercel.app/">LIVE DEMO ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td><code>02</code></td>
+    <td>
+      <strong><a href="https://github.com/Khushal-93/SureD">SURED ↗</a></strong><br/>
+      <sub>FRONTEND DEVELOPER & CONTRIBUTOR · TEAM OBSCURA</sub><br/><br/>
+      A rental security-deposit escrow concept using confirmation-based workflows for deposit release and refunds. Built as part of the 21-Day Stellar Builder Sprint.<br/><br/>
+      <sub>React · TypeScript · Node.js · MongoDB · Stellar · Soroban</sub><br/>
+      <a href="https://sure-d.vercel.app/">LIVE DEMO ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td><code>03</code></td>
+    <td>
+      <strong><a href="https://github.com/omjoshi-2307/Jal-Sanchaee-Navachar">JAL-SANCHAEE-NAVACHAR ↗</a></strong><br/>
+      <sub>TEAM LEAD · TEAM LUMINA · AISSMS TECHATHON 3.0</sub><br/><br/>
+      A smart irrigation and water-management platform exploring how field details and weather context can inform irrigation planning.<br/><br/>
+      <sub>React · TypeScript · Node.js · Firebase · Firestore</sub><br/>
+      <a href="https://jal-sanchaee-navachar-web.vercel.app/">LIVE DEMO ↗</a>
+    </td>
+  </tr>
+</table>
+
+<sub>Project roles describe my own contribution. Collaborative work and team outcomes are kept distinct from individual achievements.</sub>
+
+---
+
+<p align="right"><code>02 / THE TOOLKIT</code></p>
 
 ## Technology
 
-**Application**
-- React 19 · TypeScript · Vite 8
-- Tailwind CSS 3 · CSS custom properties
-- Motion for React · Lucide React
-- Three.js
+<table>
+  <tr>
+    <td width="150"><sub>FRONTEND</sub></td>
+    <td>React 19 · TypeScript · Vite 8 · Tailwind CSS 3 · Motion for React · Lucide React · Three.js</td>
+  </tr>
+  <tr>
+    <td><sub>QUALITY</sub></td>
+    <td>TypeScript · ESLint · Playwright · axe-core · Lighthouse CI</td>
+  </tr>
+  <tr>
+    <td><sub>WORKFLOW</sub></td>
+    <td>npm · Git · GitHub · GitHub Actions</td>
+  </tr>
+</table>
 
-**Tooling and quality**
-- npm · ESLint · TypeScript
-- Playwright · axe-core (installed temporarily in CI)
-- GitHub Actions · Lighthouse CI
+Exact dependency versions and available scripts are maintained in <a href="./package.json">package.json</a>.
 
-Exact dependency ranges and scripts are maintained in [package.json](./package.json).
+---
 
-## Run locally
+<p align="right"><code>03 / LOCAL DEVELOPMENT</code></p>
 
-### Requirements
+## Run the project
+
+**Requirements**
+
 - Node.js 24+
 - npm
 
-### Setup
+**Setup**
 
 ```bash
 git clone https://github.com/omjoshi-2307/Portfolio2307.git
@@ -64,9 +108,9 @@ npm run dev
 
 Vite prints the local development URL in the terminal (normally `http://localhost:5173/`).
 
-### Available scripts
+**Available commands**
 
-| Command | Description |
+| Command | Purpose |
 |---|---|
 | `npm run dev` | Start the development server |
 | `npm run build` | Type-check and build the production app |
@@ -74,27 +118,35 @@ Vite prints the local development URL in the terminal (normally `http://localhos
 | `npm run lint` | Run ESLint |
 | `npm run lint:fix` | Apply available ESLint fixes |
 
-## Quality checks
+---
 
-GitHub Actions currently runs:
+<p align="right"><code>04 / QUALITY & ACCESSIBILITY</code></p>
 
-- **Accessibility checks:** production build plus Playwright/axe browser checks for the homepage, custom not-found page, and mobile navigation. The checks target WCAG 2.1 A/AA and block critical or serious violations.
-- **Lighthouse audit:** mobile and desktop audits of the production portfolio URL.
+## Checks
 
-See the [Development guide](./docs/DEVELOPMENT.md) for the exact workflow and local validation expectations.
+GitHub Actions runs the repository's quality workflows:
 
-## Repository map
+- **Accessibility:** production build and Playwright/axe checks for the homepage, custom not-found page, and mobile navigation. The checks target WCAG 2.1 A/AA and block critical or serious violations.
+- **Lighthouse:** mobile and desktop audits of the deployed portfolio.
+
+See the <a href="./docs/DEVELOPMENT.md">development guide</a> for workflow details and validation expectations.
+
+---
+
+<p align="right"><code>05 / REPOSITORY MAP</code></p>
+
+## Structure
 
 ```text
 .
 ├── .github/workflows/   # Accessibility and Lighthouse CI
-├── docs/                # Architecture, structure, design, content and dev docs
+├── docs/                # Project and engineering documentation
 ├── public/              # Static public assets
 ├── src/
 │   ├── components/      # Layout, UI and illustration components
-│   ├── sections/       # Hero, About, Skills, Work, Contact
-│   ├── styles/         # Global CSS and design tokens
-│   ├── assets/         # Imported assets
+│   ├── sections/        # Portfolio sections
+│   ├── styles/          # Global CSS and design tokens
+│   ├── assets/          # Imported assets
 │   ├── hooks/
 │   ├── lib/
 │   └── App.tsx
@@ -103,37 +155,47 @@ See the [Development guide](./docs/DEVELOPMENT.md) for the exact workflow and lo
 └── package.json
 ```
 
-### Documentation
+**Documentation**
 
-The `docs/` directory is the technical documentation home:
+| Document | Coverage |
+|---|---|
+| [Index](./docs/README.md) | Documentation overview |
+| [Architecture](./docs/ARCHITECTURE.md) | Application architecture and runtime |
+| [Structure](./docs/STRUCTURE.md) | Directory map and placement conventions |
+| [Development](./docs/DEVELOPMENT.md) | Setup, scripts, checks and workflow |
+| [Design system](./docs/DESIGN-SYSTEM.md) | Visual language, tokens, typography and motion |
+| [Components](./docs/COMPONENTS.md) | Component responsibilities and behaviour |
+| [Content](./docs/CONTENT.md) | Portfolio content and factual conventions |
 
-- [Documentation index](./docs/README.md)
-- [Architecture](./docs/ARCHITECTURE.md)
-- [Repository structure](./docs/STRUCTURE.md)
-- [Development guide](./docs/DEVELOPMENT.md)
-- [Design system](./docs/DESIGN-SYSTEM.md)
-- [Component guide](./docs/COMPONENTS.md)
-- [Portfolio content inventory](./docs/CONTENT.md)
+---
 
-## Design and accessibility principles
+<p align="right"><code>06 / DESIGN PRINCIPLES</code></p>
 
-- Keep the editorial monochrome design consistent across sections.
-- Preserve responsive layouts and keyboard-visible focus.
-- Respect reduced-motion preferences for motion-based experiences.
-- Keep project roles, contributions, and event outcomes factually distinct.
-- Update documentation alongside implementation changes.
+## A few principles
 
-## Connect
+- Keep the editorial monochrome identity consistent.
+- Prefer clear hierarchy, considered spacing, and restrained visual effects.
+- Preserve responsive layouts and visible keyboard focus.
+- Respect reduced-motion preferences.
+- Keep project roles, contributions, and event outcomes accurate.
+- Update documentation alongside meaningful implementation changes.
+
+---
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/WEBSITE-18181b?style=for-the-badge&logo=vercel&logoColor=white)](https://om.runs-on.dev/)
-[![GitHub](https://img.shields.io/badge/GITHUB-18181b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/omjoshi-2307)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-18181b?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/0m-joshi2307/)
-[![Email](https://img.shields.io/badge/EMAIL-18181b?style=for-the-badge&logo=gmail&logoColor=white)](mailto:omjoshi2307@gmail.com)
+<p><code>07 / CONNECT</code></p>
 
-<br/>
+<strong>LET'S BUILD SOMETHING MEANINGFUL.</strong>
 
-<sub>Built with curiosity · Refined through iteration · © 2026 Om Joshi</sub>
+<p>
+  <a href="https://om.runs-on.dev/">PORTFOLIO</a> &nbsp;·&nbsp;
+  <a href="https://github.com/omjoshi-2307">GITHUB</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/0m-joshi2307/">LINKEDIN</a> &nbsp;·&nbsp;
+  <a href="mailto:omjoshi2307@gmail.com">EMAIL</a>
+</p>
+
+<sub>BUILT WITH CURIOSITY · REFINED THROUGH ITERATION</sub><br/>
+<sub>© 2026 OM JOSHI</sub>
 
 </div>
