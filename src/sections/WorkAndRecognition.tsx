@@ -157,7 +157,7 @@ export function WorkAndRecognition() {
                 </div>
 
                 {project.recognition && (
-                  <p className="border-l border-[#737373] pl-3 text-sm leading-relaxed text-[#D4D4D4]">
+                  <p className="border-l border-[#858585] pl-3 text-sm leading-relaxed text-[#D4D4D4]">
                     <span className="font-medium text-white">Recognition: </span>{project.recognition}
                   </p>
                 )}
@@ -214,7 +214,7 @@ export function WorkAndRecognition() {
           <div className="grid grid-cols-1 gap-3 md:grid-cols-2">
             {PARTICIPATION.map((item, index) => (
               <article key={item.name} className="flex gap-4 border-b border-[#292929] py-4">
-                <span className="font-mono text-xs text-[#737373]">0{index + 1}</span>
+                <span className="font-mono text-xs text-[#858585]">0{index + 1}</span>
                 <div className="space-y-1">
                   <h4 className="text-sm font-medium text-white">{item.name}</h4>
                   <p className="text-xs leading-relaxed text-[#858585]">{item.detail}</p>
@@ -259,7 +259,7 @@ export function WorkAndRecognition() {
             <p className="font-mono text-xs uppercase tracking-widest text-[#858585]">04.5 / LANGUAGES</p>
             <h3 className="mt-2 font-heading text-3xl font-medium uppercase text-white">Languages.</h3>
           </div>
-          <p className="text-sm text-[#D4D4D4]">English <span className="px-2 text-[#737373]">·</span> Hindi <span className="px-2 text-[#737373]">·</span> Marathi</p>
+          <p className="text-sm text-[#D4D4D4]">English <span className="px-2 text-[#858585]">·</span> Hindi <span className="px-2 text-[#858585]">·</span> Marathi</p>
         </div>
       </div>
     </section>
